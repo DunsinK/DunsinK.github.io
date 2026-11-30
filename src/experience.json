@@ -1,0 +1,78 @@
+[
+    {
+        "id": "jpmc",
+        "title": "Incoming Software Engineering Intern",
+        "organization": "JPMorgan Chase",
+        "dates": "Summer 2027",
+        "upcoming": true,
+        "summary": "Incoming Software Engineer Intern at JP Morgan & Chase",
+        "featured": {
+            "title": "Incoming SWE Summer 2027",
+            "organization": "JPMorgan Chase"
+        }
+    },
+    {
+        "id": "karura",
+        "title": "Software Engineer",
+        "organization": "Karura Robotics",
+        "dates": "Sep 2026 – Present",
+        "location": "College Station, TX",
+        "project": "rover-control",
+        "summary": "Developing a ROS2 telemetry RAG (Retrieval-Augmented Generation) assistant for monitoring and diagnosing a rover in the field.",
+        "stack": [
+            "ROS 2",
+            "Ollama",
+            "FastAPI"
+        ],
+        "featured": true,
+        "bullets": [
+            "Building an offline rover control station using Ollama, FastAPI, and ROS 2. The station feeds live telemetry into a retrieval-augmented assistant for monitoring and diagnostics during the University Rover Challenge.",
+            "Redesigned the ROS 2 telemetry agent and worked with senior engineers to define requirements for semantic retrieval and telemetry correlation, including how to measure whether answers are grounded in retrieved data."
+        ]
+    },
+    {
+        "id": "innovesta",
+        "title": "Software Engineering Intern",
+        "organization": "Innovesta Consulting",
+        "dates": "May 2026 – Aug 2026",
+        "location": "Houston, TX",
+        "featured": false,
+        "bullets": [
+            "Built an AI agent with LangGraph and LangChain that lets K–12 students generate interactive games and learn AI concepts through hands-on exercises.",
+            "Prototyped retrieval-augmented generation pipelines with pgvector and evaluated semantic search performance and integration trade-offs.",
+            "Built evaluations for agent responses and semantic search, stress-tested Docker deployments, and prototyped scaling changes with Redis and Kubernetes."
+        ]
+    },
+    {
+        "id": "aggie-agenda",
+        "title": "Lead Software Developer",
+        "organization": "Aggie Coding Club · Aggie Agenda",
+        "organizationUrl": "https://github.com/AggieAgenda/App",
+        "dates": "Sep 2025 – Feb 2026",
+        "location": "College Station, TX",
+        "project": "aggie-agenda",
+        "featured": false,
+        "bullets": [
+            "Built and deployed a platform for 282+ users to track campus hiring events and academic deadlines using React, PostgreSQL, and Django REST Framework.",
+            "Led and mentored a 20-person team working in a Dockerized monorepo. Coordinated tasks in Jira and ran code reviews and CI/CD through GitHub."
+        ]
+    },
+    {
+        "id": "teaching",
+        "title": "Undergraduate Peer Teacher",
+        "organization": "Texas A&M University",
+        "dates": "Aug 2025 – Present",
+        "location": "College Station, TX",
+        "summary": "Teaching Python and C++ as an undergraduate peer teacher at Texas A&M.",
+        "stack": [
+            "Python",
+            "C++",
+            "Computer Organization"
+        ],
+        "featured": true,
+        "bullets": [
+            "Worked with a professor and three peer teachers to teach Python fundamentals to 97 students through debugging, grading, exam proctoring, and review sessions.",
+            "Led weekly C++ review sessions and office hours covering foundational programming, data structures, and debugging in C++, Python, Haskell, and assembly."
+        ]
+    }
+]

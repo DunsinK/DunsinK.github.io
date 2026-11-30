@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Experience | Dunsin Komolafe</title>
     <link rel="stylesheet" href="../style/style.css">
+    <script type="module" src="../index.js?v=boot"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -12,8 +13,9 @@
         <header class="site-header">
             <nav aria-label="Main navigation">
                 <a href="../index.html">Home</a>
-                <a href="research.html">Projects</a>
+                <a href="projects.html">Projects</a>
                 <a href="experience.html" aria-current="page">Experience</a>
+                <a href="research.html">Research</a>
             </nav>
             <a class="xbox-link" href="landingX.html" aria-label="Open Xbox view" title="Open Xbox view">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
@@ -23,52 +25,8 @@
         </header>
         <main id="main" class="page-content">
             <h1>Experience</h1>
-            <div class="entry-list">
-                <article class="entry">
-                    <div class="role-heading">
-                        <h2>Software Engineer</h2>
-                        <p class="meta">Sep 2026 – Present</p>
-                    </div>
-                    <p class="organization">Karura Robotics <span>· College Station, TX</span></p>
-                    <ul class="details">
-                        <li>Building an offline rover control station using Ollama, FastAPI, and ROS 2. The station feeds live telemetry into a retrieval-augmented assistant for monitoring and diagnostics during the University Rover Challenge.</li>
-                        <li>Redesigned the ROS 2 telemetry agent and worked with senior engineers to define requirements for semantic retrieval and telemetry correlation, including how to measure whether answers are grounded in retrieved data.</li>
-                    </ul>
-                </article>
-                <article class="entry">
-                    <div class="role-heading">
-                        <h2>Software Engineering Intern</h2>
-                        <p class="meta">May 2026 – Aug 2026</p>
-                    </div>
-                    <p class="organization">Innovesta Consulting <span>· Houston, TX</span></p>
-                    <ul class="details">
-                        <li>Built an agent with LangGraph and LangChain that lets K–12 students generate interactive games and learn AI concepts through hands-on exercises.</li>
-                        <li>Prototyped retrieval-augmented generation pipelines with pgvector and evaluated semantic search performance and integration trade-offs.</li>
-                        <li>Built evaluations for agent responses and semantic search, stress-tested Docker deployments, and prototyped scaling changes with Redis and Kubernetes.</li>
-                    </ul>
-                </article>
-                <article class="entry">
-                    <div class="role-heading">
-                        <h2>Lead Software Developer</h2>
-                        <p class="meta">Sep 2025 – Feb 2026</p>
-                    </div>
-                    <p class="organization"><a href="https://github.com/AggieAgenda/App">Aggie Coding Club · Aggie Agenda</a> <span>· College Station, TX</span></p>
-                    <ul class="details">
-                        <li>Built and deployed a platform for 282+ users to track campus hiring events and academic deadlines using React, PostgreSQL, and Django REST Framework.</li>
-                        <li>Led and mentored a 20-person team working in a Dockerized monorepo. Coordinated tasks in Jira and ran code reviews and CI/CD through GitHub.</li>
-                    </ul>
-                </article>
-                <article class="entry">
-                    <div class="role-heading">
-                        <h2>Undergraduate Teaching Assistant</h2>
-                        <p class="meta">Aug 2025 – Present</p>
-                    </div>
-                    <p class="organization">Texas A&amp;M University <span>· College Station, TX</span></p>
-                    <ul class="details">
-                        <li>Worked with a professor and three peer teachers to teach Python fundamentals to 97 students through debugging, grading, exam proctoring, and review sessions.</li>
-                        <li>Led weekly C++ review sessions and office hours covering foundational programming, data structures, and debugging in C++, Python, Haskell, and assembly.</li>
-                    </ul>
-                </article>
+            <div data-content="experience">
+                <noscript><p>Enable JavaScript to load the full experience entries.</p></noscript>
             </div>
         </main>
     </div>

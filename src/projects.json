@@ -1,0 +1,98 @@
+[
+    {
+        "id": "fairplay",
+        "title": "FairPlay",
+        "organization": "Build4Good Hackathon",
+        "stack": [
+            "FastAPI",
+            "React Native",
+            "OpenCV"
+        ],
+        "summary": "A phone-camera referee that calls lines and awards points in racket sports.",
+        "description": "An automated referee for racket sports, built with a four-person team and awarded first place at Build4Good 2026. A React Native app streams the camera to a FastAPI service, and an OpenCV and YOLOv8 pipeline tracks the ball, finds the court, and makes the line call.",
+        "featured": true,
+        "links": [
+            {
+                "label": "Demo video",
+                "url": "https://youtu.be/Z3UByxiCfNE"
+            },
+            {
+                "label": "Source code",
+                "url": "https://github.com/DunsinK/FairPlay-Build4GoodHackathon-2026"
+            }
+        ]
+    },
+    {
+        "id": "aggie-agenda",
+        "title": "Aggie Agenda",
+        "organization": "Aggie Coding Club",
+        "stack": [
+            "React",
+            "Django REST Framework",
+            "PostgreSQL"
+        ],
+        "summary": "A shared calendar for Texas A&M hiring events and academic deadlines.",
+        "description": "A shared calendar for campus hiring events and academic deadlines at Texas A&M. I led a 20-person team that built and deployed the platform for 282+ users.",
+        "image": {
+            "src": "./assets/AggieAgendaProject.png",
+            "alt": "Aggie Agenda logo"
+        },
+        "featured": true,
+        "links": [
+            {
+                "label": "Website",
+                "url": "https://aggieagenda.com"
+            },
+            {
+                "label": "Source code",
+                "url": "https://github.com/AggieAgenda/App"
+            }
+        ]
+    },
+    {
+        "id": "ojustdance",
+        "title": "OJustDance",
+        "organization": "HackTX",
+        "stack": [
+            "React",
+            "MediaPipe",
+            "Supabase"
+        ],
+        "summary": "Random 1v1 dance battles scored from each player's webcam.",
+        "description": "A HackTX project that pairs two players into a live dance battle. Each browser grades the dancer's pose with MediaPipe against a shared chart, and the scores meet over a match socket.",
+        
+        "featured": true,
+        "links": [
+            {
+                "label": "Live demo",
+                "url": "https://ojustdance-frontend.vercel.app"
+            },
+            {
+                "label": "Source code",
+                "url": "https://github.com/DunsinK/ojustdance"
+            }
+        ]
+    },
+    {
+        "id": "talking-coach",
+        "title": "Real Time Talking Coach",
+        "stack": [
+            "React",
+            "TypeScript",
+            "Vite"
+        ],
+        "summary": "A web interface for a speech coach that responds while the user is still talking.",
+        "description": "A web interface for a speech coach that responds while the user is still talking.",
+        "featured": false,
+        "links": [
+            {
+                "label": "Live demo",
+                "url": "https://rtc-tidal26.vercel.app"
+            },
+            {
+                "label": "Source code",
+                "url": "https://github.com/DunsinK/RTC_Tidal26"
+            }
+        ]
+    }
+]

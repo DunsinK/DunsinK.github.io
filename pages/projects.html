@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projects | Dunsin Komolafe</title>
     <link rel="stylesheet" href="../style/style.css">
+    <script type="module" src="../index.js?v=boot"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -12,8 +13,9 @@
         <header class="site-header">
             <nav aria-label="Main navigation">
                 <a href="../index.html">Home</a>
-                <a href="research.html" aria-current="page">Projects</a>
+                <a href="projects.html" aria-current="page">Projects</a>
                 <a href="experience.html">Experience</a>
+                <a href="research.html">Research</a>
             </nav>
             <a class="xbox-link" href="landingX.html" aria-label="Open Xbox view" title="Open Xbox view">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
@@ -23,30 +25,8 @@
         </header>
         <main id="main" class="page-content">
             <h1>Projects</h1>
-            <div class="entry-list">
-                <article class="entry" id="rover-control">
-                    <h2>Offline Rover Control Station</h2>
-                    <p class="meta">Karura Robotics · Ollama, ROS 2, FastAPI</p>
-                    <p>An offline control station for the University Rover Challenge. A retrieval-augmented assistant uses live rover telemetry to help operators monitor the system and diagnose issues. I redesigned the telemetry agent and worked with senior engineers to define how to measure whether its answers were grounded in retrieved data.</p>
-                </article>
-                <article class="entry" id="aggie-agenda">
-                    <h2>Aggie Agenda</h2>
-                    <p class="meta">Aggie Coding Club · React, Django REST Framework, PostgreSQL</p>
-                    <p>A shared calendar for campus hiring events and academic deadlines at Texas A&amp;M. I led a 20-person team that built and deployed the platform for 282+ users.</p>
-                    <ul class="inline-links" aria-label="Aggie Agenda links">
-                        <li><a href="https://aggieagenda.com">Website</a></li>
-                        <li><a href="https://github.com/AggieAgenda/App">Source code</a></li>
-                    </ul>
-                </article>
-                <article class="entry" id="talking-coach">
-                    <h2>Real Time Talking Coach</h2>
-                    <p class="meta">React · TypeScript · Vite</p>
-                    <p>A web interface for a speech coach that responds while the user is still talking.</p>
-                    <ul class="inline-links" aria-label="Real Time Talking Coach links">
-                        <li><a href="https://rtc-tidal26.vercel.app">Live demo</a></li>
-                        <li><a href="https://github.com/DunsinK/RTC_Tidal26">Source code</a></li>
-                    </ul>
-                </article>
+            <div data-content="projects">
+                <noscript><p>Enable JavaScript to load the full projects entries.</p></noscript>
             </div>
         </main>
     </div>

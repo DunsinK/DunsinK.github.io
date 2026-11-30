@@ -3,34 +3,136 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Xbox View | Dunsin Komolafe</title>
-    <link rel="stylesheet" href="../style/style.css">
+    <meta name="description" content="Explore Dunsin Komolafe’s projects, experience, and games in an Xbox-inspired dashboard.">
+    <title>Xbox Dashboard | Dunsin Komolafe</title>
+    <link rel="stylesheet" href="../style/xbox.css">
+    <script type="module" src="../index.js?v=boot"></script>
+    <script type="module" src="../src/theme.js"></script>
 </head>
-<body class="xbox-view">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="site-shell">
-        <header class="site-header">
-            <nav aria-label="Main navigation">
-                <a href="../index.html">Home</a>
-                <a href="research.html">Projects</a>
-                <a href="experience.html">Experience</a>
+<body class="dashboard">
+    <a class="skip-link" href="#dashboard-main">Skip to content</a>
+    <div class="dashboard-shell">
+        <header class="dashboard-header">
+            <nav class="channel-nav" aria-label="Dashboard channels">
+                <div class="channel-list" role="tablist" aria-label="Channels" hidden>
+                    <button id="tab-home" role="tab" aria-selected="true" aria-controls="home" type="button">Home</button>
+                    <button id="tab-social" role="tab" aria-selected="false" aria-controls="social" tabindex="-1" type="button">Social</button>
+                    <button id="tab-games" role="tab" aria-selected="false" aria-controls="games" tabindex="-1" type="button">Games</button>
+                    <button id="tab-media" role="tab" aria-selected="false" aria-controls="media" tabindex="-1" type="button">Media</button>
+                    <button id="tab-settings" role="tab" aria-selected="false" aria-controls="settings" tabindex="-1" type="button">Settings</button>
+                    <button id="tab-discover" role="tab" aria-selected="false" aria-controls="discover" tabindex="-1" type="button">Discover</button>
+                </div>
             </nav>
-            <a class="xbox-link" href="../index.html" aria-label="Return to standard view" title="Return to standard view">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+            <a class="dashboard-exit" href="../index.html">
+                <span>Standard view</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
                     <path d="M12 0a12 12 0 0 1 7.37 2.53c-2.06-1.39-5.3.22-7.37 1.43-2.07-1.21-5.31-2.82-7.37-1.43A12 12 0 0 1 12 0ZM3.6 3.43C4.92 2.75 8.01 5.3 9.57 6.8 5.19 11.82 1.76 17.06 3 19.94A12 12 0 0 1 3.6 3.43Zm16.8 0A12 12 0 0 1 21 19.94c1.24-2.88-2.19-8.12-6.57-13.14 1.56-1.5 4.65-4.05 5.97-3.37ZM12 9.14c4.61 3.52 9.8 9.35 8.35 11.48a12 12 0 0 1-16.7 0C2.2 18.49 7.39 12.66 12 9.14Z"/>
                 </svg>
             </a>
         </header>
-        <main id="main" class="console-content">
-            <h1>Dunsin Komolafe</h1>
-            <p>Computer science at Texas A&amp;M University</p>
-            <nav class="console-links" aria-label="Portfolio sections">
-                <a href="research.html">Projects</a>
-                <a href="experience.html">Experience</a>
-                <a href="mailto:dunsink@tamu.edu">Email</a>
-            </nav>
-            <p><a href="../index.html">Return to standard view</a></p>
+
+        <main id="dashboard-main">
+            <section id="home" class="channel-panel" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+                <div class="dashboard-grid home-grid">
+                    <a class="dash-tile tile-profile" href="../index.html#name">
+                        <img src="../assets/LinkedInPFP.jpg" alt="" width="400" height="400">
+                        <div class="profile-text">
+                            <h1>Dunsin<br>Komolafe</h1>
+                            <p>Computer Science at Texas A&amp;M</p>
+                        </div>
+                        <span class="tile-caption">View profile</span>
+                    </a>
+                    <a class="dash-tile tile-green" href="projects.html"><strong>Projects</strong><span>Explore my work</span></a>
+                    <a class="dash-tile tile-slate" href="experience.html"><strong>Experience</strong><span>Roles and organizations</span></a>
+                    <a class="dash-tile tile-slate" href="research.html"><strong>Research</strong><span>Rover telemetry and retrieval</span></a>
+                    <a class="dash-tile tile-game" href="#games" data-channel="games" hidden><strong>Rover Signal</strong><span>Play in the Games channel</span></a>
+                </div>
+                <h2 class="dashboard-section">Selected work</h2>
+                <div class="dashboard-grid" data-content="dashboard-featured"></div>
+            </section>
+
+            <section id="social" class="channel-panel" role="tabpanel" aria-labelledby="tab-social" tabindex="0" hidden>
+                <div class="social-layout">
+                    <div>
+                        <h2>Social</h2>
+                        <div class="dashboard-grid social-links">
+                            <a class="dash-tile tile-blue" href="https://linkedin.com/in/dunsink"><strong>LinkedIn</strong><span>Connect with me</span></a>
+                            <a class="dash-tile tile-slate" href="https://github.com/DunsinK"><strong>GitHub</strong><span>DunsinK</span></a>
+                            <a class="dash-tile tile-green" href="mailto:dunsink@tamu.edu"><strong>Email</strong><span>dunsink@tamu.edu</span></a>
+                        </div>
+                    </div>
+                    <figure class="avatar-card">
+                        <div class="avatar-stage">
+                            <img class="avatar-fallback" src="../assets/LinkedInPFP.jpg" alt="Portrait of Dunsin Komolafe" width="400" height="400">
+                            <div data-avatar aria-hidden="true"></div>
+                        </div>
+                        <figcaption>DunsinK <span>Texas A&amp;M</span></figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section id="games" class="channel-panel" role="tabpanel" aria-labelledby="tab-games" tabindex="0" hidden>
+                <h2>Games</h2>
+                <div class="dashboard-grid">
+                    <button class="dash-tile tile-game game-cover" type="button" data-play>
+                        <span class="signal-mark" aria-hidden="true"></span>
+                        <strong>Rover Signal</strong>
+                        <span>Recover lost telemetry and get back to base.</span>
+                    </button>
+                </div>
+                <p class="game-load-error" role="status"></p>
+            </section>
+
+            <section id="media" class="channel-panel" role="tabpanel" aria-labelledby="tab-media" tabindex="0" hidden>
+                <h2>Media</h2>
+                <div class="dashboard-grid" data-content="dashboard-demos"></div>
+            </section>
+
+            <section id="settings" class="channel-panel" role="tabpanel" aria-labelledby="tab-settings" tabindex="0" hidden>
+                <h2>Settings</h2>
+                <fieldset class="motion-settings">
+                    <legend>Dashboard motion</legend>
+                    <label><input type="radio" name="motion" value="system" checked> Follow system settings</label>
+                    <label><input type="radio" name="motion" value="reduced"> Reduce motion</label>
+                </fieldset>
+                <a class="dashboard-button" href="../index.html">Return to standard view</a>
+            </section>
+
+            <section id="discover" class="channel-panel" role="tabpanel" aria-labelledby="tab-discover" tabindex="0" hidden>
+                <h2>Discover</h2>
+                <h3 class="dashboard-section">Projects</h3>
+                <div class="dashboard-grid" data-content="dashboard-projects"></div>
+                <h3 class="dashboard-section">Experience</h3>
+                <div class="dashboard-grid" data-content="dashboard-experience"></div>
+            </section>
+            <noscript><p>Enable JavaScript to switch channels and play Rover Signal.</p></noscript>
         </main>
+        <footer class="dashboard-footer">
+            <span>Arrow keys move between channels or tiles.</span>
+            <a href="../index.html">Standard portfolio</a>
+        </footer>
     </div>
+    <dialog class="rover-dialog" aria-labelledby="rover-title">
+        <div class="rover-header">
+            <h2 id="rover-title">Rover Signal</h2>
+            <button class="dashboard-button" type="button" data-close-game>Close</button>
+        </div>
+        <p id="rover-help">Collect all three signals and return to base before the battery runs out. Move with the arrow keys, WASD, or the buttons below.</p>
+        <div class="rover-hud">
+            <p>Battery <strong data-battery></strong></p>
+            <p>Signals <strong data-signals></strong></p>
+        </div>
+        <div class="rover-board" data-board tabindex="0" role="group" aria-label="Rover board" aria-describedby="rover-help"></div>
+        <p class="rover-status" data-game-status role="status"></p>
+        <div class="rover-actions">
+            <div class="rover-pad" aria-label="Rover controls" role="group">
+                <button type="button" data-move="up" aria-label="Move up">↑</button>
+                <button type="button" data-move="left" aria-label="Move left">←</button>
+                <button type="button" data-move="down" aria-label="Move down">↓</button>
+                <button type="button" data-move="right" aria-label="Move right">→</button>
+            </div>
+            <button class="dashboard-button" type="button" data-restart-game>Restart</button>
+        </div>
+    </dialog>
 </body>
 </html>

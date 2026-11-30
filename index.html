@@ -6,6 +6,7 @@
     <meta name="description" content="Dunsin Komolafe, a Texas A&amp;M computer science student building software for robotics, AI, and the web.">
     <title>Dunsin Komolafe</title>
     <link rel="stylesheet" href="style/style.css">
+    <script type="module" src="index.js?v=boot"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -13,9 +14,9 @@
         <header class="site-header">
             <nav aria-label="Main navigation">
                 <a href="index.html" aria-current="page">Home</a>
-                <a href="pages/research.html">Projects</a>
+                <a href="pages/projects.html">Projects</a>
                 <a href="pages/experience.html">Experience</a>
-                <a href = "pages/research.html"> Research</a>
+                <a href="pages/research.html">Research</a>
             </nav>
             <a class="xbox-link" href="pages/landingX.html" aria-label="Open Xbox view" title="Open Xbox view">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
@@ -35,73 +36,68 @@
                 </div>
                 <div class="intro-copy">
                     <h1 id="name">Dunsin Komolafe</h1>
-                    <p>Hi, I’m a computer science student at Texas A&amp;M University working on <strong>distributed Systems</strong>,  <strong>full-stack applications</strong>, and <strong>robotics & autonomous Navigation</strong>.</p>
-                    <p>At Karura Robotics, I’m building an offline rover control station that helps operators make sense of live telemetry during the University Rover Challenge. Previously, I built a game-generation agent for K–12 students at Innovesta Consulting and led development of Aggie Agenda, an academic planning platform used by 282+ people.</p>
-                    <p>I also teach Python and C++ as an undergraduate teaching assistant at Texas A&amp;M.</p>
+                    <p>Hi, I’m a Junior computer science student at Texas A&amp;M University working on <strong>distributed Systems</strong>,  <strong>full-stack applications</strong>, and <strong>robotics & autonomous Navigation</strong>.</p>
                     <p class="contact"><a href="mailto:dunsink@tamu.edu">dunsink@tamu.edu</a></p>
                 </div>
             </section>
 
             <section class="home-work" aria-labelledby="selected-work">
-                <h2 id="selected-work">Selected Work</h2>
-                <div class="entry-list">
+                <h2 id="selected-work">Experience</h2>
+                <div data-content="featured-experience">
                     <article class="entry work-entry">
                         <p class="meta">JPMC</p>
                         <div>
-                            <h3><a href="pages/research.html#rover-control">Incoming SWE Summer 2027</a></h3>
+                            <h3><a href="pages/experience.html#jpmc">Incoming SWE Summer 2027</a></h3>
                             <p>Incoming Software Engineer Intern at JP Morgan & Chase</p>
-                            
                         </div>
                     </article>
                     <article class="entry work-entry">
                         <p class="meta">Karura Robotics</p>
                         <div>
-                            <h3><a href="pages/research.html#rover-control">Software Engineer Control Station</a></h3>
-                            <p>A telemetry-grounded assistant for monitoring and diagnosing a rover in the field.</p>
+                            <h3><a href="pages/experience.html#karura">Software Engineer</a></h3>
+                            <p>Developing a ROS2 telemetry RAG (Retrieval-Augmented Generation) assistant for monitoring and diagnosing a rover in the field.</p>
                             <p class="meta">ROS 2 · Ollama · FastAPI</p>
                         </div>
                     </article>
                     <article class="entry work-entry">
-                        <p class="meta">Aggie Coding Club</p>
+                        <p class="meta">Texas A&amp;M University</p>
                         <div>
-                            <h3><a href="pages/research.html#aggie-agenda">Aggie Agenda</a></h3>
-                            <p>A shared calendar for Texas A&amp;M hiring events and academic deadlines.</p>
-                            <p class="meta">React · Django REST Framework · PostgreSQL</p>
+                            <h3><a href="pages/experience.html#teaching">Undergraduate Peer Teacher</a></h3>
+                            <p>Teaching Python and C++ as an undergraduate peer teacher at Texas A&amp;M.</p>
+                            <p class="meta">Python · C++ · Computer Organization</p>
                         </div>
                     </article>
                 </div>
-                <p class="section-link"><a href="pages/research.html">View all projects</a></p>
+                <p class="section-link"><a href="pages/experience.html">View all Experience</a></p>
             </section>
-
-            <section class="home-work" aria-labelledby="selected-work">
-                <h2 id="selected-work">Projects</h2>
-                <div class="entry-list">
-                    <article class="entry work-entry">
-                        <p class="meta">JPMC</p>
-                        <div>
-                            <h3><a href="pages/projects.html#rover-control">Incoming SWE Summer 2027</a></h3>
-                            <p>Incoming Software Engineer Intern at JP Morgan & Chase</p>
-                            
-                        </div>
-                    </article>
+            <section class="home-work" aria-labelledby="research-opportunities">
+                <h2 id="research-opportunities">Research</h2>
+                <div>
+                    <p>Currently loooking for research opportunities in the field of robotics, Autonomous Systems, Machine Learning, and Artificial Intelligence. Please contact at dunsink@tamu.edu with any oppurtunities.</p>
+                </div>
+                <p class="section-link"><a href="pages/research.html">View Research</a></p>
+            </section>
+            <section class="home-work" aria-labelledby="selected-projects">
+                <h2 id="selected-projects">Projects</h2>
+                <div data-content="featured">
                     <article class="entry work-entry">
                         <p class="meta">Karura Robotics</p>
                         <div>
-                            <h3><a href="pages/experience.html#rover-control">Software Engineer Control Station</a></h3>
+                            <h3><a href="pages/projects.html#rover-control">Offline Rover Control Station</a></h3>
                             <p>A telemetry-grounded assistant for monitoring and diagnosing a rover in the field.</p>
-                            <p class="meta">ROS 2 · Ollama · FastAPI</p>
+                            <p class="meta">Ollama · ROS 2 · FastAPI</p>
                         </div>
                     </article>
                     <article class="entry work-entry">
                         <p class="meta">Aggie Coding Club</p>
                         <div>
-                            <h3><a href="pages/research.html#aggie-agenda">Aggie Agenda</a></h3>
+                            <h3><a href="pages/projects.html#aggie-agenda">Aggie Agenda</a></h3>
                             <p>A shared calendar for Texas A&amp;M hiring events and academic deadlines.</p>
                             <p class="meta">React · Django REST Framework · PostgreSQL</p>
                         </div>
                     </article>
                 </div>
-                <p class="section-link"><a href="pages/research.html">View all projects</a></p>
+                <p class="section-link"><a href="pages/projects.html">View all Projects</a></p>
             </section>
         </main>
     </div>

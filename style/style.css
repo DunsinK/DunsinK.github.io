@@ -172,10 +172,43 @@ strong { color: var(--heading); }
     border-top: 1px solid var(--rule);
 }
 
+.project-entry {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    align-items: start;
+    gap: 0 1rem;
+}
+
+.project-thumb {
+    width: 4.5rem;
+    height: 4.5rem;
+    max-width: 4.5rem;
+    min-width: 0;
+    justify-self: start;
+    overflow: hidden;
+    border-radius: 0.35rem;
+}
+
+.project-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.project-copy { min-width: 0; }
+
 .work-entry {
     display: grid;
     grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
     gap: 0.3rem 2.75rem;
+}
+
+.work-entry.has-thumb {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    align-items: start;
+    gap: 0.35rem 1rem;
 }
 
 .entry p { margin-bottom: 0.5rem; }
@@ -218,38 +251,9 @@ strong { color: var(--heading); }
 
 .details li + li { margin-top: 0.35rem; }
 
-.xbox-view {
-    color-scheme: dark;
-    --background: #101711;
-    --heading: #f5fbf5;
-    --text: #dae5da;
-    --muted: #b8c8b8;
-    --link: #abdfa4;
-    --rule: #3d4b3e;
-    --xbox: #9cde93;
-}
-
-.xbox-view .xbox-link:hover { background: #263a28; }
-.console-content { padding-block: 3rem; }
-
-.console-links {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
-    gap: 0.75rem;
-    margin-block: 1.75rem;
-}
-
-.console-links a {
-    display: flex;
-    align-items: flex-end;
-    min-height: 6rem;
-    padding: 1rem;
-    background: #234f28;
-    color: var(--heading);
-    font-weight: 700;
-}
-
-.console-links a:hover { background: #306637; }
+.research-details dt { color: var(--heading); font-weight: 700; }
+.research-details dd { margin: 0 0 0.75rem; }
+.entry .related-project { margin-top: 0.65rem; }
 
 @media (max-width: 42rem) {
     .site-shell { width: calc(100% - 2rem); }
@@ -259,6 +263,7 @@ strong { color: var(--heading); }
     .intro { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2rem; }
     .profile { max-width: 10.5rem; }
     .work-entry { grid-template-columns: 1fr; }
+    .work-entry.has-thumb { grid-template-columns: 4.5rem minmax(0, 1fr); }
     .work-entry > .meta { margin-bottom: 0; }
     .page-content { padding-top: 2rem; }
 }
