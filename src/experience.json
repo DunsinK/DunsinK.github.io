@@ -5,13 +5,14 @@
         "organization": "JPMorgan Chase",
         "dates": "Summer 2027",
         "upcoming": true,
+        "location": "Houston, TX",
         "summary": "Incoming Software Engineer Intern at JP Morgan & Chase",
         "image": {
             "src": "./assets/experience/jpmc.jpg",
             "alt": "JPMorgan Chase logo"
         },
         "featured": {
-            "title": "Incoming SWE Summer 2027",
+            "title": "Incoming SWE Intern Summer 2027",
             "organization": "JPMorgan Chase"
         }
     },
