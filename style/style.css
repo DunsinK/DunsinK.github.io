@@ -16,12 +16,12 @@ body {
     background: var(--background);
     color: var(--text);
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 1rem;
-    line-height: 1.65;
+    font-size: 0.9375rem;
+    line-height: 1.6;
 }
 
 .site-shell {
-    width: min(100% - 3rem, 72rem);
+    width: min(100% - 6rem, 54rem);
     margin-inline: auto;
 }
 
@@ -44,7 +44,7 @@ body {
 
 .site-header nav a {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
 }
 
 .site-header nav a[aria-current="page"] {
@@ -108,21 +108,21 @@ h1, h2, h3 {
 
 h1 {
     margin: 0 0 1.15rem;
-    font-size: clamp(2rem, 4.6vw, 2.75rem);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
     font-weight: 500;
     letter-spacing: -0.035em;
 }
 
 h2 {
     margin: 0 0 0.75rem;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: 500;
     letter-spacing: -0.02em;
 }
 
 h3 {
     margin: 0 0 0.3rem;
-    font-size: 1.125rem;
+    font-size: 1rem;
 }
 
 p { margin: 0 0 1rem; }
@@ -147,7 +147,7 @@ strong { color: var(--heading); }
     margin: 0;
     padding: 0;
     list-style: none;
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
 }
 
 .profile .inline-links {
@@ -156,7 +156,7 @@ strong { color: var(--heading); }
 }
 
 .intro-copy { max-width: 50rem; }
-.intro-copy p { font-size: 1.0625rem; }
+.intro-copy p { font-size: 0.9375rem; }
 .intro-copy .contact { margin-bottom: 0; }
 
 .home-work {
@@ -216,7 +216,7 @@ strong { color: var(--heading); }
 
 .meta, .organization span {
     color: var(--muted);
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
 }
 
 .section-link { margin-top: 0.65rem; }
