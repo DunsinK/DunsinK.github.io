@@ -229,6 +229,16 @@ strong { color: var(--heading); }
 .page-content > h1 { margin-bottom: 1.5rem; }
 .page-content .entry h2 { margin-bottom: 0.3rem; }
 
+.resume-fallback { margin-bottom: 0.75rem; }
+
+.resume-frame {
+    display: block;
+    width: 100%;
+    height: min(78vh, 60rem);
+    min-height: 36rem;
+    border: 1px solid var(--rule);
+}
+
 .role-heading {
     display: flex;
     flex-wrap: wrap;
@@ -266,4 +276,5 @@ strong { color: var(--heading); }
     .work-entry.has-thumb { grid-template-columns: 4.5rem minmax(0, 1fr); }
     .work-entry > .meta { margin-bottom: 0; }
     .page-content { padding-top: 2rem; }
+    .resume-frame { height: 75vh; min-height: 30rem; }
 }
