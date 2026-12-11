@@ -64,13 +64,11 @@ function renderProject(project, featured = false) {
         heading.append(projectLink(project));
         container.append(heading, element('p', project.summary ?? ''));
         if (project.stack?.length) container.append(element('p', project.stack.join(' · '), 'meta'));
-        if (project.image) {
-            article.classList.add('has-thumb');
-            container.prepend(element('p', project.organization ?? '', 'meta'));
-            article.append(projectImage(project), container);
-        } else {
-            article.append(element('p', project.organization ?? '', 'meta'), container);
-        }
+        container.prepend(element('p', project.organization ?? '', 'meta'));
+        article.classList.add('has-thumb');
+        const thumb = project.image ? projectImage(project) : element('div', '', 'project-thumb');
+        if (!project.image) thumb.setAttribute('aria-hidden', 'true');
+        article.append(thumb, container);
         return article;
     }
     article.id = project.id;

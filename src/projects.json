@@ -10,6 +10,10 @@
             "YOLOv8"
         ],
         "summary": "A phone-camera referee that calls lines and awards points in racket sports.",
+        "image": {
+            "src": "./assets/projects/fairplay.png",
+            "alt": "Aggie Agenda logo"
+        },
         "description": "An automated referee for racket sports, built with a four-person team and awarded first place at Build4Good 2026. A React Native app streams the camera to a FastAPI service, and an OpenCV and YOLOv8 pipeline tracks the ball, finds the court, and makes the line call.",
         "bullets": [
             "Built an automated phone-camera referee for racket sports with a four-person team, and won first place overall at Build4Good 2026 against 160+ participants.",
@@ -73,6 +77,10 @@
             "Built a HackTX dance battle that pairs two players at random. Each browser scores the dancer's pose locally with MediaPipe against a shared chart, so the camera video stays on the device.",
             "Charts are pose sequences timed to a song. Live scores meet over a match socket, and Supabase stores the charts and the finished match."
         ],
+        "image": {
+            "src": "./assets/projects/ojustdance.png",
+            "alt": "OJustDance logo"
+        },
         "featured": true,
         "links": [
             {
