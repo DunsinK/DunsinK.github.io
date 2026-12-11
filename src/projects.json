@@ -6,10 +6,15 @@
         "stack": [
             "FastAPI",
             "React Native",
-            "OpenCV"
+            "OpenCV",
+            "YOLOv8"
         ],
         "summary": "A phone-camera referee that calls lines and awards points in racket sports.",
         "description": "An automated referee for racket sports, built with a four-person team and awarded first place at Build4Good 2026. A React Native app streams the camera to a FastAPI service, and an OpenCV and YOLOv8 pipeline tracks the ball, finds the court, and makes the line call.",
+        "bullets": [
+            "Built an automated phone-camera referee for racket sports with a four-person team, and won first place overall at Build4Good 2026 against 160+ participants.",
+            "Built a YOLOv8 and OpenCV pipeline that finds the court, tracks the ball, and makes the in/out call. A React Native app streams frames to a FastAPI service, which awards the point and announces the side that scored."
+        ],
         "featured": true,
         "links": [
             {
@@ -17,7 +22,7 @@
                 "url": "https://youtu.be/Z3UByxiCfNE"
             },
             {
-                "label": "Source code",
+                "label": "Github",
                 "url": "https://github.com/DunsinK/FairPlay-Build4GoodHackathon-2026"
             }
         ]
@@ -33,6 +38,10 @@
         ],
         "summary": "A shared calendar for Texas A&M hiring events and academic deadlines.",
         "description": "A shared calendar for campus hiring events and academic deadlines at Texas A&M. I led a 20-person team that built and deployed the platform for 282+ users.",
+        "bullets": [
+            "Built and deployed a shared calendar for Texas A&M hiring events and academic deadlines. 282+ users track those dates with React, Django REST Framework, and PostgreSQL.",
+            "Led a 20-person team in a Dockerized monorepo, with tasks in Jira and reviews and CI through GitHub."
+        ],
         "image": {
             "src": "./assets/AggieAgendaProject.png",
             "alt": "Aggie Agenda logo"
@@ -44,7 +53,7 @@
                 "url": "https://aggieagenda.com"
             },
             {
-                "label": "Source code",
+                "label": "Github",
                 "url": "https://github.com/AggieAgenda/App"
             }
         ]
@@ -60,7 +69,10 @@
         ],
         "summary": "Random 1v1 dance battles scored from each player's webcam.",
         "description": "A HackTX project that pairs two players into a live dance battle. Each browser grades the dancer's pose with MediaPipe against a shared chart, and the scores meet over a match socket.",
-        
+        "bullets": [
+            "Built a HackTX dance battle that pairs two players at random. Each browser scores the dancer's pose locally with MediaPipe against a shared chart, so the camera video stays on the device.",
+            "Charts are pose sequences timed to a song. Live scores meet over a match socket, and Supabase stores the charts and the finished match."
+        ],
         "featured": true,
         "links": [
             {
@@ -68,7 +80,7 @@
                 "url": "https://ojustdance-frontend.vercel.app"
             },
             {
-                "label": "Source code",
+                "label": "Github",
                 "url": "https://github.com/DunsinK/ojustdance"
             }
         ]
@@ -77,12 +89,17 @@
         "id": "RTC",
         "title": "Real Time Talking Coach",
         "stack": [
+            "Rust",
+            "Tauri",
             "React",
-            "TypeScript",
-            "Vite"
+            "Vosk"
         ],
-        "summary": "A web interface for a speech coach that responds while the user is still talking.",
-        "description": "A web interface for a speech coach that responds while the user is still talking.",
+        "summary": "A desktop speech coach that responds while the user is still talking.",
+        "description": "A Tidal 2026 desktop speech coach. A Rust and Vosk pipeline tracks pace, pauses, and filler words while the user is still talking, and a React interface shows the live cues.",
+        "bullets": [
+            "Built a Tidal 2026 speech coach that listens while the user is still talking. A Rust and Vosk pipeline tracks pace, pauses, and filler words and sends live cues to a React interface.",
+            "Packaged the app with Tauri so that analysis stays on the machine. After the session, a Gemini summary turns the transcript into coaching notes."
+        ],
         "featured": false,
         "links": [
             {
@@ -90,7 +107,7 @@
                 "url": "https://rtc-tidal26.vercel.app"
             },
             {
-                "label": "Source code",
+                "label": "Github",
                 "url": "https://github.com/DunsinK/RTC_Tidal26"
             }
         ]

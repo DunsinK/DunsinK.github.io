@@ -174,15 +174,15 @@ strong { color: var(--heading); }
 
 .project-entry {
     display: grid;
-    grid-template-columns: 4.5rem minmax(0, 1fr);
-    align-items: start;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    align-items: center;
     gap: 0 1rem;
 }
 
 .project-thumb {
-    width: 4.5rem;
-    height: 4.5rem;
-    max-width: 4.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    max-width: 3.5rem;
     min-width: 0;
     justify-self: start;
     overflow: hidden;
@@ -206,8 +206,8 @@ strong { color: var(--heading); }
 }
 
 .work-entry.has-thumb {
-    grid-template-columns: 4.5rem minmax(0, 1fr);
-    align-items: start;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    align-items: center;
     gap: 0.35rem 1rem;
 }
 
@@ -273,7 +273,7 @@ strong { color: var(--heading); }
     .intro { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2rem; }
     .profile { max-width: 10.5rem; }
     .work-entry { grid-template-columns: 1fr; }
-    .work-entry.has-thumb { grid-template-columns: 4.5rem minmax(0, 1fr); }
+    .work-entry.has-thumb { grid-template-columns: 3.5rem minmax(0, 1fr); }
     .work-entry > .meta { margin-bottom: 0; }
     .page-content { padding-top: 2rem; }
     .resume-frame { height: 75vh; min-height: 30rem; }

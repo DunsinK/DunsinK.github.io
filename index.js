@@ -82,7 +82,14 @@ function renderProject(project, featured = false) {
     const metadata = [project.organization, ...(project.stack ?? [])].filter(Boolean);
     container.append(heading);
     if (metadata.length) container.append(element('p', metadata.join(' · '), 'meta'));
-    container.append(element('p', project.description ?? ''));
+    if (project.summary) container.append(element('p', project.summary));
+    if (project.bullets?.length) {
+        const bullets = element('ul', '', 'details');
+        bullets.append(...project.bullets.map(bullet => element('li', bullet)));
+        container.append(bullets);
+    } else if (project.description) {
+        container.append(element('p', project.description));
+    }
     if (project.links?.length) {
         const links = element('ul', '', 'inline-links');
         links.setAttribute('aria-label', `${project.title} links`);
@@ -107,7 +114,14 @@ function renderFeaturedRole(role) {
     if (summary) details.append(element('p', summary));
     const stack = overrides.stack ?? role.stack;
     if (stack?.length) details.append(element('p', stack.join(' · '), 'meta'));
-    article.append(element('p', overrides.organization ?? role.organization, 'meta'), details);
+    const organization = element('p', overrides.organization ?? role.organization, 'meta');
+    if (role.image) {
+        article.classList.add('has-thumb');
+        details.prepend(organization);
+        article.append(projectImage(role), details);
+    } else {
+        article.append(organization, details);
+    }
     return article;
 }
 
@@ -133,16 +147,24 @@ function renderRole(role, summary = false) {
     const organization = element('p', role.organizationUrl && !summary ? '' : role.organization, 'organization');
     if (role.organizationUrl && !summary) organization.append(link(role.organization, role.organizationUrl));
     if (role.location) organization.append(element('span', ` · ${role.location}`));
-    article.append(heading, organization);
+    const content = [heading, organization];
     if (!summary && role.bullets?.length) {
         const bullets = element('ul', '', 'details');
         bullets.append(...role.bullets.map(bullet => element('li', bullet)));
-        article.append(bullets);
+        content.push(bullets);
     }
     if (!summary && role.project) {
         const related = element('p', '', 'related-project');
         related.append(link('View related project', new URL(`#${role.project}`, projectsUrl)));
-        article.append(related);
+        content.push(related);
+    }
+    if (!summary && role.image) {
+        article.classList.add('project-entry');
+        const copy = element('div', '', 'project-copy');
+        copy.append(...content);
+        article.append(projectImage(role), copy);
+    } else {
+        article.append(...content);
     }
     return article;
 }

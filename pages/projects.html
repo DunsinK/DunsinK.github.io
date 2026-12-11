@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projects | Dunsin Komolafe</title>
-    <link rel="stylesheet" href="../style/style.css">
-    <script type="module" src="../index.js?v=boot"></script>
+    <link rel="stylesheet" href="../style/style.css?v=center">
+    <script type="module" src="../index.js?v=home"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -29,8 +29,12 @@
                 <article class="entry" id="fairplay">
                     <div class="project-copy">
                         <h2>FairPlay</h2>
-                        <p class="meta">Build4Good Hackathon · FastAPI · React Native · OpenCV</p>
-                        <p>An automated referee for racket sports, built with a four-person team and awarded first place at Build4Good 2026. A React Native app streams the camera to a FastAPI service, and an OpenCV and YOLOv8 pipeline tracks the ball, finds the court, and makes the line call.</p>
+                        <p class="meta">Build4Good Hackathon · FastAPI · React Native · OpenCV · YOLOv8</p>
+                        <p>A phone-camera referee that calls lines and awards points in racket sports.</p>
+                        <ul class="details">
+                            <li>Built an automated phone-camera referee for racket sports with a four-person team, and won first place overall at Build4Good 2026 against 160+ participants.</li>
+                            <li>Built a YOLOv8 and OpenCV pipeline that finds the court, tracks the ball, and makes the in/out call. A React Native app streams frames to a FastAPI service, which awards the point and announces the side that scored.</li>
+                        </ul>
                         <ul class="inline-links" aria-label="FairPlay links">
                             <li><a href="https://youtu.be/Z3UByxiCfNE">Demo video</a></li>
                             <li><a href="https://github.com/DunsinK/FairPlay-Build4GoodHackathon-2026">Source code</a></li>
@@ -44,7 +48,11 @@
                     <div class="project-copy">
                         <h2>Aggie Agenda</h2>
                         <p class="meta">Aggie Coding Club · React · Django REST Framework · PostgreSQL</p>
-                        <p>A shared calendar for campus hiring events and academic deadlines at Texas A&amp;M. I led a 20-person team that built and deployed the platform for 282+ users.</p>
+                        <p>A shared calendar for Texas A&amp;M hiring events and academic deadlines.</p>
+                        <ul class="details">
+                            <li>Built and deployed a shared calendar for Texas A&amp;M hiring events and academic deadlines. 282+ users track those dates with React, Django REST Framework, and PostgreSQL.</li>
+                            <li>Led a 20-person team in a Dockerized monorepo, with tasks in Jira and reviews and CI through GitHub.</li>
+                        </ul>
                         <ul class="inline-links" aria-label="Aggie Agenda links">
                             <li><a href="https://aggieagenda.com">Website</a></li>
                             <li><a href="https://github.com/AggieAgenda/App">Source code</a></li>
@@ -55,18 +63,26 @@
                     <div class="project-copy">
                         <h2>OJustDance</h2>
                         <p class="meta">HackTX · React · MediaPipe · Supabase</p>
-                        <p>A HackTX project that pairs two players into a live dance battle. Each browser grades the dancer's pose with MediaPipe against a shared chart, and the scores meet over a match socket.</p>
+                        <p>Random 1v1 dance battles scored from each player's webcam.</p>
+                        <ul class="details">
+                            <li>Built a HackTX dance battle that pairs two players at random. Each browser scores the dancer's pose locally with MediaPipe against a shared chart, so the camera video stays on the device.</li>
+                            <li>Charts are pose sequences timed to a song. Live scores meet over a match socket, and Supabase stores the charts and the finished match.</li>
+                        </ul>
                         <ul class="inline-links" aria-label="OJustDance links">
                             <li><a href="https://ojustdance-frontend.vercel.app">Live demo</a></li>
                             <li><a href="https://github.com/DunsinK/ojustdance">Source code</a></li>
                         </ul>
                     </div>
                 </article>
-                <article class="entry" id="talking-coach">
+                <article class="entry" id="RTC">
                     <div class="project-copy">
                         <h2>Real Time Talking Coach</h2>
-                        <p class="meta">React · TypeScript · Vite</p>
-                        <p>A web interface for a speech coach that responds while the user is still talking.</p>
+                        <p class="meta">Rust · Tauri · React · Vosk</p>
+                        <p>A desktop speech coach that responds while the user is still talking.</p>
+                        <ul class="details">
+                            <li>Built a Tidal 2026 speech coach that listens while the user is still talking. A Rust and Vosk pipeline tracks pace, pauses, and filler words and sends live cues to a React interface.</li>
+                            <li>Packaged the app with Tauri so that analysis stays on the machine. After the session, a Gemini summary turns the transcript into coaching notes.</li>
+                        </ul>
                         <ul class="inline-links" aria-label="Real Time Talking Coach links">
                             <li><a href="https://rtc-tidal26.vercel.app">Live demo</a></li>
                             <li><a href="https://github.com/DunsinK/RTC_Tidal26">Source code</a></li>

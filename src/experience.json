@@ -6,6 +6,10 @@
         "dates": "Summer 2027",
         "upcoming": true,
         "summary": "Incoming Software Engineer Intern at JP Morgan & Chase",
+        "image": {
+            "src": "./assets/experience/jpmc.jpg",
+            "alt": "JPMorgan Chase logo"
+        },
         "featured": {
             "title": "Incoming SWE Summer 2027",
             "organization": "JPMorgan Chase"
@@ -24,7 +28,11 @@
             "Ollama",
             "FastAPI"
         ],
-        "featured": true,
+        "image": {
+            "src": "./assets/experience/karura.jpg",
+            "alt": "Karura Robotics logo"
+        },
+        "featured": false,
         "bullets": [
             "Building an offline rover control station using Ollama, FastAPI, and ROS 2. The station feeds live telemetry into a retrieval-augmented assistant for monitoring and diagnostics during the University Rover Challenge.",
             "Redesigned the ROS 2 telemetry agent and worked with senior engineers to define requirements for semantic retrieval and telemetry correlation, including how to measure whether answers are grounded in retrieved data."
@@ -69,6 +77,10 @@
             "C++",
             "Computer Organization"
         ],
+        "image": {
+            "src": "./assets/experience/teaching.jpg",
+            "alt": "Texas A&M University logo"
+        },
         "featured": true,
         "bullets": [
             "Worked with a professor and three peer teachers to teach Python fundamentals to 97 students through debugging, grading, exam proctoring, and review sessions.",
